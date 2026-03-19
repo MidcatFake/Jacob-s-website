@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strength</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<script>
+window.addEventListener("scroll", function() {
+  const header = document.querySelector("header");
+  if (window.scrollY > 50) {
+    header.classList.add("scrolled");
+  } else {
+    header.classList.remove("scrolled");
+  }
+});
+</script>
+
+<body>
+
+<header>
+  <nav>
+    <ul>
+  <li><a href="records.html">World Records</a></li>
+  <li><a href="about.html">Benefits</a></li>
+  <li><a href="tips.html">Tips</a></li>
+</ul>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero-image">
+  <div class="hero-text">
+    <h1>PHYSICAL STRENGTH</h1>
+    <a href="newpage.html" class="hero-btn">More</a>
+  </div>
+</div>
+
+</main>
+
+<script>
+window.addEventListener("scroll", function() {
+  const header = document.querySelector("header");
+  if (window.scrollY > 50) {
+    header.classList.add("scrolled");
+  } else {
+    header.classList.remove("scrolled");
+  }
+});
+</script>
+
+<footer>
+  © <span id="year"></span> Strength Co.
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const year = new Date().getFullYear();
+  const span = document.getElementById("year");
+  if (span) span.textContent = year;
+});
+</script>
+</body>
+</html>

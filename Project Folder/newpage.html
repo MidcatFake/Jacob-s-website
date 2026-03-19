@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strength</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>
+window.addEventListener("scroll", function() {
+  const header = document.querySelector("header");
+  if (window.scrollY > 50) {
+    header.classList.add("scrolled");
+  } else {
+    header.classList.remove("scrolled");
+  }
+});
+</script>
+
+</head>
+
+<body>
+<header>
+  <nav>
+    <ul>
+      <li><a href="index.html" class="btn">Home</a></li>
+      <li><a href="records.html" class="btn">World Records</a></li>
+      <li><a href="about.html" class="btn">Benefits</a></li>
+      <li><a href="tips.html" class="btn">Tips</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<section id="videos" class="videos-container">
+  <h2>Heavy Lifting Videos</h2>
+  <p>Take a look at what incredible strength can achieve!</p>
+
+  <div class="video-grid">
+
+    <div class="video-box">
+      <video controls>
+        <source src="https://packaged-media.redd.it/mjjjtjh8rc651/pb/m2-res_1080p.mp4?m=DASHPlaylist.mpd&var=sgpssan&v=1&e=1773190800&s=12727e82f98b745b550d5bf045c857b69d7bf56b" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="video-box">
+      <video controls>
+        <source src="https://packaged-media.redd.it/6jh3hw51mhze1/pb/m2-res_1280p.mp4?m=DASHPlaylist.mpd&var=sgpssan&v=1&e=1773190800&s=5d27381467c5a4587c9705b151e9a09fc501dad4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="video-box">
+      <video controls>
+        <source src="https://packaged-media.redd.it/pstopd8nb7pd1/pb/m2-res_1920p.mp4?m=DASHPlaylist.mpd&c=wh_ben_en&var=sgpssan&v=1&e=1773190800&s=3438888ae1688deeaeb2ba1ec41ec75e93f1ef46" type="video/mp4">
+      </video>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 Strength Co Ltd.</p>
+</footer>
+
+</body>
+</html>
